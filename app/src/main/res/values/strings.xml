@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SoMemeGen</string>
+    <string name="add_sound">Ajouter un son</string>
+    <string name="stop_all">Tout arrêter</string>
+    <string name="empty_title">Aucun mème sonore</string>
+    <string name="empty_description">Ajoute un fichier audio pour créer ton premier bouton.</string>
+    <string name="play_sound">Lire %1$s</string>
+    <string name="stop_sound">Arrêter %1$s</string>
+    <string name="delete_sound">Supprimer %1$s</string>
+    <string name="delete_title">Supprimer ce son ?</string>
+    <string name="delete_message">« %1$s » sera supprimé de l’application.</string>
+    <string name="delete_confirm">Supprimer</string>
+    <string name="cancel">Annuler</string>
+    <string name="status_ready">Appuyer pour écouter</string>
+    <string name="status_loading">Chargement…</string>
+    <string name="status_playing">Lecture en cours</string>
+    <string name="import_success">%1$s ajouté</string>
+    <string name="import_error">Impossible d’importer ce fichier audio.</string>
+    <string name="delete_error">Impossible de supprimer ce son.</string>
+    <string name="file_missing">Le fichier audio est introuvable.</string>
+    <string name="playback_error">Impossible de lire ce fichier audio.</string>
+    <string name="audio_file_icon">Fichier audio</string>
+</resources>
